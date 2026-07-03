@@ -1,0 +1,7 @@
+export { authService } from './auth.service'
+export { profileService } from './profile.service'
+export { doctorService } from './doctor.service'
+export { appointmentService } from './appointment.service'
+export { consultationService } from './consultation.service'
+export { storageService } from './storage.service'
+export { adminService } from './admin.service'
